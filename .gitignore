@@ -1,0 +1,19 @@
+# Environment files
+.env
+
+# Database files
+*.db
+data/
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Backup files
+backup-*.db
+backup-*.gz
+
+# Python cache
+__pycache__/
+*.pyc
